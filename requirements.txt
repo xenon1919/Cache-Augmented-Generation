@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-google-genai
+google-generativeai
+python-dotenv
+pydantic
+langchain-community
+langchain-text-splitters
+faiss-cpu
